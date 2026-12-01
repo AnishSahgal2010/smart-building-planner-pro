@@ -2,6 +2,9 @@
 
 A standalone Civil Engineering / Building Planning dashboard built with vanilla HTML, CSS and JavaScript. It runs locally and stores your data in browser LocalStorage.
 
+## Live Demo
+https://anishsahgal2010.github.io/smart-building-planner-pro/
+
 ## Run it
 1. Extract the ZIP.
 2. Open the folder in VS Code.
